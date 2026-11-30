@@ -38,11 +38,7 @@ Fish
 <!-- /content -->
 
 <!-- content: gallery02 -->
-[![Nathan Chen standing beneath a brick arcade](../assets/images/gallery02/2257b281.jpg)](../assets/images/gallery02/2257b281_original.jpg)
-
-[![Nathan Chen seated on dark sand](../assets/images/gallery02/889feca7.jpg)](../assets/images/gallery02/889feca7_original.jpg)
-
-[![Nathan Chen beside the sea](../assets/images/gallery02/a9f50161.jpg)](../assets/images/gallery02/a9f50161_original.jpg)
+![生](../assets/images/personal-brand/nathan-new-york.jpg)
 <!-- /content -->
 
 <!-- content: mebrand-08 -->

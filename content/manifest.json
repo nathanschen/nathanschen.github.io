@@ -745,9 +745,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><a href=\"assets/images/gallery02/2257b281_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery02/2257b281.jpg?v=60fdec52\" alt=\"Nathan Chen standing beneath a brick arcade\" loading=\"lazy\"></span></a></li>",
-            "<li><a href=\"assets/images/gallery02/889feca7_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery02/889feca7.jpg?v=60fdec52\" alt=\"Nathan Chen seated on dark sand\" loading=\"lazy\"></span></a></li>",
-            "<li><a href=\"assets/images/gallery02/a9f50161_original.jpg?v=60fdec52\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/gallery02/a9f50161.jpg?v=60fdec52\" alt=\"Nathan Chen beside the sea\" loading=\"lazy\"></span></a></li>"
+            "<li><a href=\"assets/images/personal-brand/nathan-new-york.jpg\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/personal-brand/nathan-new-york.jpg\" alt=\"Nathan Chen with the New York skyline\" loading=\"lazy\"></span></a></li>"
           ]
         },
         {

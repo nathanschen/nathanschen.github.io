@@ -25,7 +25,7 @@ for (const page of manifest.pages) {
 		}
 	}
 }
-assert.equal(images, 44);
+assert.equal(images, 42);
 assert.throws(() => core.parseFile('<!-- content: a -->oops'), /closing marker/);
 assert.throws(() => core.parseFile('<!-- content: a -->x<!-- /content -->\n<!-- content: a -->y<!-- /content -->'), /Duplicate/);
 assert.equal(core.siteURL('../assets/photo.jpg?v=1#x', 'content/zarlab.md'), 'assets/photo.jpg?v=1#x');
