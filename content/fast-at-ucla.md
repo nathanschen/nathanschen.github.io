@@ -58,6 +58,22 @@ Tools: Photoshop
 [![FAST at UCLA Executive Directors 2024-2025](../assets/images/gallery07/b35e58d2.jpg)](../assets/images/gallery07/b35e58d2_original.jpg)
 <!-- /content -->
 
+<!-- content: fast-editorial-director -->
+## Editorial Director
+<!-- /content -->
+
+<!-- content: fast-editorial-copy -->
+As Editorial Director for the 2024-2025 and 2025-2026 school year, I led and directed the Editorial Committee, a team of 25 photographers who each led 6-8 photoshoots annually, working with members across our entire 300-person club. The bulk of the work throughout the year are these photoshoots, which are coordinated by me. High-level ideation starts with single phrases or ideas produced by me or suggested by an editorial member, and finer details are handled by 1-3 editorial members assigned to each shoot.
+
+I heavily encouraged teamwork, especially on the first photoshoot of the school year, to ensure that all aspects of each shoot are thoughtful, reasoned, and well-developed.
+
+As an Editorial member, you must lead discussions on creative direction (mood, location, styling, models, etc.) and be decisive. You must also handle logistics of the shoot (transportation, setup, breakdown, etc.). You must also lead the models and stylists during the shoot, directing poses, outfit changes, props, and accessories, while also controlling the camera and lighting. Then, once you get home, you must cull the photos and edit them. (It's a lot of work. And it's all voluntary.)
+
+As Editorial Director, I provide a structured and detailed information guide and spreadsheet that keeps track of moodboards, contact info, and photoshoot logistics. I also provide advice during weekly meeting and guidance at photoshoots.
+
+The other half of my job is being a part of the Executive Board and working with the 22 other board members on club direction, events, socials, and problem-solving. I have large input into our runway (to account for camera angles) and our magazine (photoshoot ordering and layouts). Particularly, the club direction has leaned more and more towards professional development, allowing our members to jumpstart their careers in fashion and modeling with true projects and experience.
+<!-- /content -->
+
 <!-- content: text39 -->
 ## Additional Projects
 <!-- /content -->

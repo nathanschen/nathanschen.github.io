@@ -189,6 +189,16 @@
           ]
         },
         {
+          "key": "fast-editorial-director",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "fast-editorial-copy",
+          "type": "text",
+          "tag": "p"
+        },
+        {
           "key": "text39",
           "type": "text",
           "tag": "p"

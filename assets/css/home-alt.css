@@ -1092,3 +1092,8 @@ body.logo-returning .site-main > .inner > section.inactive {
 		object-fit: contain;
 	}
 }
+
+#fastatucla-section .fast-editorial-title {
+	font-size: 1.375em;
+	line-height: 1.3;
+}
