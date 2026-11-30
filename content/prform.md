@@ -11,12 +11,8 @@ home_subtitle: "Deep learning for viral genomes"
 Deep learning for viral genomes
 <!-- /content -->
 
-<!-- content: prform-03 -->
-Research collaboration · Manuscript draft
-<!-- /content -->
-
 <!-- content: prform-04 -->
-- [Project code](https://github.com/khoa-yelo/PRForm)
+Paper coming soon!
 <!-- /content -->
 
 <!-- content: prform-05 -->

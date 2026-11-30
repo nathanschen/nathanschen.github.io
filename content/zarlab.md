@@ -13,7 +13,7 @@ Computer vision for laboratory automation
 
 <!-- content: zarlab-03 -->
 - [Read the paper](https://arxiv.org/abs/2610.02668)
-- [Watch my demo](https://youtu.be/2uhUXwGiP90)
+- [Watch our demo](https://youtu.be/2uhUXwGiP90)
 <!-- /content -->
 
 <!-- content: zarlab-04 -->

@@ -67,11 +67,11 @@ As Editorial Director for the 2024-2025 and 2025-2026 school year, I led and dir
 
 I heavily encouraged teamwork, especially on the first photoshoot of the school year, to ensure that all aspects of each shoot are thoughtful, reasoned, and well-developed.
 
-As an Editorial member, you must lead discussions on creative direction (mood, location, styling, models, etc.) and be decisive. You must also handle logistics of the shoot (transportation, setup, breakdown, etc.). You must also lead the models and stylists during the shoot, directing poses, outfit changes, props, and accessories, while also controlling the camera and lighting. Then, once you get home, you must cull the photos and edit them. (It's a lot of work. And it's all voluntary.)
+As an Editorial member, you must lead discussions on creative direction (mood, location, styling, models, etc.) and be decisive. You must also handle logistics of the shoot (transportation, setup, breakdown, etc.). You must also lead the models and stylists during the shoot, directing poses, outfit changes, props, and accessories, while controlling the camera and lighting. Then, once you get home, you must cull the photos and edit them. (It's a lot of work. And it's all voluntary.)
 
-As Editorial Director, I provide a structured and detailed information guide and spreadsheet that keeps track of moodboards, contact info, and photoshoot logistics. I also provide advice during weekly meeting and guidance at photoshoots.
+As Editorial Director, I provide a structured and detailed information guide and spreadsheet that keeps track of moodboards, contact info, and photoshoot logistics. I also provide advice during weekly meetings and guidance at photoshoots.
 
-The other half of my job is being a part of the Executive Board and working with the 22 other board members on club direction, events, socials, and problem-solving. I have large input into our runway (to account for camera angles) and our magazine (photoshoot ordering and layouts). Particularly, the club direction has leaned more and more towards professional development, allowing our members to jumpstart their careers in fashion and modeling with true projects and experience.
+The other half of my job was being a part of the Executive Board and working with the 22 other board members on club direction, events, socials, and problem-solving. I had large input into our runway (to account for camera angles) and our magazine (photoshoot ordering and layouts). Particularly, the club direction has leaned more and more towards professional development, allowing our members to jumpstart their careers in fashion and modeling with real projects and experience.
 <!-- /content -->
 
 <!-- content: text39 -->

@@ -13,6 +13,7 @@
 		'articles',
 		'personal',
 		'studio',
+		'template',
 	]);
 
 	function routeToStandard(hash, replace = false) {

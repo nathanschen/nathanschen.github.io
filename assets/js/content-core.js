@@ -85,6 +85,9 @@
 				const caption = html.slice(0, table.index).replace(/^<p>|<\/p>$/g, '').replace(/^<strong>|<\/strong>$/g, '').trim();
 				return (caption ? `<caption>${caption}</caption>` : '') + table[1];
 			}
+			if (spec.type === 'button-notice') {
+				return `<span class="alt-aquarium-button" aria-disabled="true"><span>${escapeHTML(source.trim())}</span></span>`;
+			}
 			if (spec.type === 'buttons') {
 				return [...html.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => `<a class="alt-aquarium-button" role="button" href="${m[1]}"><span>${m[2]}</span></a>`).join('');
 			}

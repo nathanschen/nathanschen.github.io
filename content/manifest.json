@@ -530,13 +530,8 @@
           "tag": "p"
         },
         {
-          "key": "prform-03",
-          "type": "text",
-          "tag": "p"
-        },
-        {
           "key": "prform-04",
-          "type": "buttons",
+          "type": "button-notice",
           "tag": "div"
         },
         {
@@ -901,6 +896,121 @@
         },
         {
           "key": "articles-12",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "template",
+      "file": "content/template.md",
+      "blocks": [
+        {
+          "key": "template-title",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "template-subtitle",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-actions",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "template-overview",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "template-body",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-gallery",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/template/project-image.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/template/project-image.svg\" alt=\"Replace with a project image\" width=\"1200\" height=\"800\" loading=\"lazy\"></a><figcaption></figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "template-results",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "template-results-copy",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-additional-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "template-additional-body",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-links-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "template-links-body",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-links-list",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "template-links-actions",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "template-collection-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "template-entry-one",
+          "type": "heading",
+          "tag": "h3"
+        },
+        {
+          "key": "template-entry-one-meta",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-entry-two",
+          "type": "heading",
+          "tag": "h3"
+        },
+        {
+          "key": "template-entry-two-meta",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "template-entry-three",
+          "type": "heading",
+          "tag": "h3"
+        },
+        {
+          "key": "template-entry-three-meta",
           "type": "text",
           "tag": "p"
         }

@@ -8,7 +8,7 @@ const renderer = core.createRenderer(require('../assets/js/vendor/marked.umd.js'
 const root = path.resolve(__dirname, '..');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'content/manifest.json'), 'utf8'));
 
-assert.equal(manifest.pages.length, 7);
+assert.equal(manifest.pages.length, 8);
 let blocks = 0;
 let images = 0;
 for (const page of manifest.pages) {
@@ -25,7 +25,7 @@ for (const page of manifest.pages) {
 		}
 	}
 }
-assert.equal(images, 42);
+assert.equal(images, 43);
 assert.throws(() => core.parseFile('<!-- content: a -->oops'), /closing marker/);
 assert.throws(() => core.parseFile('<!-- content: a -->x<!-- /content -->\n<!-- content: a -->y<!-- /content -->'), /Duplicate/);
 assert.equal(core.siteURL('../assets/photo.jpg?v=1#x', 'content/zarlab.md'), 'assets/photo.jpg?v=1#x');

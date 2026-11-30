@@ -63,3 +63,7 @@ The first path is the visible image. The outer link opens the full-size image. K
 Commit and push the edited Markdown files and any new image assets to GitHub. The website reads these Markdown files when opened, refreshed, or navigated to. Running the sync command before committing also keeps the static HTML fallback current. Local edits do not change the public website until pushed to GitHub.
 
 If a marker or table is accidentally broken, the local command reports the problem and the website retains its last valid static content.
+
+## Subpage template
+
+Open `index.html#template` to preview the reusable subpage layout. Edit `content/template.md` to try titles, subtitles, buttons, body paragraphs, image captions, and results text. Replace the placeholder image link with a project asset. When creating another route, copy its section shell and manifest entry too, using unique content keys.
