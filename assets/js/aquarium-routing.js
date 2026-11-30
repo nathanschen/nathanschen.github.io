@@ -14,6 +14,7 @@
 		'personal',
 		'studio',
 		'template',
+		'sustainability',
 	]);
 
 	function routeToStandard(hash, replace = false) {

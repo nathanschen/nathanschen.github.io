@@ -5,6 +5,7 @@ This is a static, self-hosted export of the public Carrd portfolio. It is ready 
 ## Edit the site
 
 - Edit subpage text, homepage project labels, links, and photos in [`content/`](content/README.md). Each main subpage has its own Markdown file.
+- Edit UCLA Sustainability in [`content/sustainability.md`](content/sustainability.md), including its project descriptions and supporting document links. The subpage route is `#sustainability`.
 - Run `node scripts/content.cjs --serve` for a live editing preview at `http://localhost:8001`. Save a Markdown file to see the change.
 - Run `node scripts/content.cjs` to update the static HTML fallback, or `node scripts/content.cjs --check` to verify it is in sync.
 - Edit structural layouts in `index.html` and `assets/css/home-alt.css`. The editable sections are identified by content markers.

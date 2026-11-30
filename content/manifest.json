@@ -18,7 +18,8 @@
         {
           "key": "buttons11",
           "type": "list",
-          "tag": "ul"
+          "tag": "ul",
+          "openInNewTab": true
         },
         {
           "key": "text32",
@@ -367,7 +368,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/checker-interface.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/checker-interface.jpg\" alt=\"Labware Setup Checker interface with annotated camera feed, status updates, detection logs, and predicted protocol\" width=\"1496\" height=\"1500\" loading=\"lazy\"></a><figcaption>The browser interface brings the camera feed, detection logs, and protocol reference into one view.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/checker-interface.jpg\"><img src=\"assets/images/zarlab/checker-interface.jpg\" alt=\"Labware Setup Checker interface with annotated camera feed, status updates, detection logs, and predicted protocol\" width=\"1496\" height=\"1500\" loading=\"lazy\"></a><figcaption>The browser interface brings the camera feed, detection logs, and protocol reference into one view.</figcaption></figure></li>"
           ]
         },
         {
@@ -391,7 +392,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/application-flow.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/application-flow.jpg\" alt=\"Diagram of user, browser, and backend interactions from session creation through analysis and session release\" width=\"1800\" height=\"817\" loading=\"lazy\"></a><figcaption>Application flow: capture, analysis, protocol matching, logs, and session management. Team manuscript figure.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/application-flow.jpg\"><img src=\"assets/images/zarlab/application-flow.jpg\" alt=\"Diagram of user, browser, and backend interactions from session creation through analysis and session release\" width=\"1800\" height=\"817\" loading=\"lazy\"></a><figcaption>Application flow: capture, analysis, protocol matching, logs, and session management. Team manuscript figure.</figcaption></figure></li>"
           ]
         },
         {
@@ -415,8 +416,8 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/deck-before-verification.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/deck-before-verification.jpg\" alt=\"Camera image of an Opentrons Flex deck before verification\" width=\"1439\" height=\"959\" loading=\"lazy\"></a><figcaption>The camera sees the physical deck.</figcaption></figure></li>",
-            "<li><figure><a href=\"assets/images/zarlab/verified-deck.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/verified-deck.jpg\" alt=\"Annotated deck with green correct states and colored setup mismatches\" width=\"776\" height=\"517\" loading=\"lazy\"></a><figcaption>The checker returns slot-level labels and highlights mismatches.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/deck-before-verification.jpg\"><img src=\"assets/images/zarlab/deck-before-verification.jpg\" alt=\"Camera image of an Opentrons Flex deck before verification\" width=\"1439\" height=\"959\" loading=\"lazy\"></a><figcaption>The camera sees the physical deck.</figcaption></figure></li>",
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/verified-deck.jpg\"><img src=\"assets/images/zarlab/verified-deck.jpg\" alt=\"Annotated deck with green correct states and colored setup mismatches\" width=\"776\" height=\"517\" loading=\"lazy\"></a><figcaption>The checker returns slot-level labels and highlights mismatches.</figcaption></figure></li>"
           ]
         },
         {
@@ -446,8 +447,8 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/camera-view-one.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/camera-view-one.jpg\" alt=\"Annotated Flex deck from an alternate camera position\" width=\"1075\" height=\"717\" loading=\"lazy\"></a><figcaption>Alternate camera viewpoint used to examine robustness.</figcaption></figure></li>",
-            "<li><figure><a href=\"assets/images/zarlab/camera-view-two.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/camera-view-two.jpg\" alt=\"Annotated Flex deck from another camera position\" width=\"1049\" height=\"699\" loading=\"lazy\"></a><figcaption>The same deck viewed from a different angle.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/camera-view-one.jpg\"><img src=\"assets/images/zarlab/camera-view-one.jpg\" alt=\"Annotated Flex deck from an alternate camera position\" width=\"1075\" height=\"717\" loading=\"lazy\"></a><figcaption>Alternate camera viewpoint used to examine robustness.</figcaption></figure></li>",
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/camera-view-two.jpg\"><img src=\"assets/images/zarlab/camera-view-two.jpg\" alt=\"Annotated Flex deck from another camera position\" width=\"1049\" height=\"699\" loading=\"lazy\"></a><figcaption>The same deck viewed from a different angle.</figcaption></figure></li>"
           ]
         },
         {
@@ -471,7 +472,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/vision-pipeline.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/vision-pipeline.jpg\" alt=\"Diagram of camera capture, segmentation, geometric slot correction, classification, protocol matching, and interface output\" width=\"1800\" height=\"1005\" loading=\"lazy\"></a><figcaption>The team\u2019s vision and protocol-matching pipeline.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/vision-pipeline.jpg\"><img src=\"assets/images/zarlab/vision-pipeline.jpg\" alt=\"Diagram of camera capture, segmentation, geometric slot correction, classification, protocol matching, and interface output\" width=\"1800\" height=\"1005\" loading=\"lazy\"></a><figcaption>The team\u2019s vision and protocol-matching pipeline.</figcaption></figure></li>"
           ]
         },
         {
@@ -495,7 +496,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/zarlab/research-poster-team.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/research-poster-team.jpg\" alt=\"Project team beside the Labware Setup Checker research poster\" loading=\"lazy\"></a></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/zarlab/research-poster-team.jpg\"><img src=\"assets/images/zarlab/research-poster-team.jpg\" alt=\"Project team beside the Labware Setup Checker research poster\" loading=\"lazy\"></a></figure></li>"
           ]
         },
         {
@@ -570,7 +571,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/prform/dataset-workflow.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/dataset-workflow.jpg\" alt=\"PRForm dataset workflow linking NCBI inputs, normalized metadata, sequence clusters, annotation features, and a joined model-ready dataset\" width=\"1900\" height=\"781\" loading=\"lazy\"></a><figcaption>Data curation workflow from the manuscript draft: source records become derived tables, then a validated join produces the model-ready dataset.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/prform/dataset-workflow.jpg\"><img src=\"assets/images/prform/dataset-workflow.jpg\" alt=\"PRForm dataset workflow linking NCBI inputs, normalized metadata, sequence clusters, annotation features, and a joined model-ready dataset\" width=\"1900\" height=\"781\" loading=\"lazy\"></a><figcaption>Data curation workflow from the manuscript draft: source records become derived tables, then a validated join produces the model-ready dataset.</figcaption></figure></li>"
           ]
         },
         {
@@ -594,7 +595,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/prform/model-and-benchmarks.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/model-and-benchmarks.jpg\" alt=\"Draft figure showing PRForm architecture and comparisons with PRFect on independent and genus-held-out evaluation sets\" width=\"916\" height=\"920\" loading=\"lazy\"></a><figcaption>Draft Figure 1: model architecture and benchmark comparisons. These are team results from the supplied manuscript draft.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/prform/model-and-benchmarks.jpg\"><img src=\"assets/images/prform/model-and-benchmarks.jpg\" alt=\"Draft figure showing PRForm architecture and comparisons with PRFect on independent and genus-held-out evaluation sets\" width=\"916\" height=\"920\" loading=\"lazy\"></a><figcaption>Draft Figure 1: model architecture and benchmark comparisons. These are team results from the supplied manuscript draft.</figcaption></figure></li>"
           ]
         },
         {
@@ -665,8 +666,8 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/prform/prediction-analysis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/prediction-analysis.jpg\" alt=\"Draft analysis of PRForm scores, confusion matrix, false-positive categories, and an example candidate frameshift\" width=\"1684\" height=\"914\" loading=\"lazy\"></a><figcaption>Draft Figure 2: predictions and apparent false positives, including a candidate for further investigation.</figcaption></figure></li>",
-            "<li><figure><a href=\"assets/images/prform/virome-scale-predictions.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/virome-scale-predictions.jpg\" alt=\"Draft PRForm analysis across viral genomes, protein functions, and structural annotation groups\" width=\"1143\" height=\"881\" loading=\"lazy\"></a><figcaption>Draft Figure 3: virome-scale predictions and protein context. Predicted candidates are not experimentally confirmed discoveries.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/prform/prediction-analysis.jpg\"><img src=\"assets/images/prform/prediction-analysis.jpg\" alt=\"Draft analysis of PRForm scores, confusion matrix, false-positive categories, and an example candidate frameshift\" width=\"1684\" height=\"914\" loading=\"lazy\"></a><figcaption>Draft Figure 2: predictions and apparent false positives, including a candidate for further investigation.</figcaption></figure></li>",
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/prform/virome-scale-predictions.jpg\"><img src=\"assets/images/prform/virome-scale-predictions.jpg\" alt=\"Draft PRForm analysis across viral genomes, protein functions, and structural annotation groups\" width=\"1143\" height=\"881\" loading=\"lazy\"></a><figcaption>Draft Figure 3: virome-scale predictions and protein context. Predicted candidates are not experimentally confirmed discoveries.</figcaption></figure></li>"
           ]
         },
         {
@@ -685,7 +686,7 @@
           "tag": "div",
           "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
           "items": [
-            "<li><figure><a href=\"assets/images/prform/model-interpretation.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/model-interpretation.jpg\" alt=\"Draft interpretation figure combining integrated-gradient profiles, discovered motifs, and in-silico perturbation experiments\" width=\"1680\" height=\"1031\" loading=\"lazy\"></a><figcaption>Draft Figure 5: integrated gradients, motif analysis, and in-silico experiments. Interpretation results belong to the collaborative project.</figcaption></figure></li>"
+            "<li><figure><a class=\"thumbnail\" href=\"assets/images/prform/model-interpretation.jpg\"><img src=\"assets/images/prform/model-interpretation.jpg\" alt=\"Draft interpretation figure combining integrated-gradient profiles, discovered motifs, and in-silico perturbation experiments\" width=\"1680\" height=\"1031\" loading=\"lazy\"></a><figcaption>Draft Figure 5: integrated gradients, motif analysis, and in-silico experiments. Interpretation results belong to the collaborative project.</figcaption></figure></li>"
           ]
         },
         {
@@ -1013,6 +1014,124 @@
           "key": "template-entry-three-meta",
           "type": "text",
           "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "sustainability",
+      "file": "content/sustainability.md",
+      "blocks": [
+        {
+          "key": "sustainability-title",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "sustainability-subtitle",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-overview-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "sustainability-overview",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-seeds-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "sustainability-seeds-context",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-seeds-work",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-seeds-links",
+          "type": "buttons",
+          "tag": "div",
+          "openInNewTab": true
+        },
+        {
+          "key": "sustainability-seeds-gallery",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2879.jpg\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2879.jpg\" alt=\"Seed examined under a microscope\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2885.jpg\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2885.jpg\" alt=\"Close-up of a seed surface under a microscope\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2886.jpg\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2886.jpg\" alt=\"Seed beside a measurement scale\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2970.jpg\" class=\"thumbnail n04\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2970.jpg\" alt=\"Germinating seeds in a petri dish\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2971.jpg\" class=\"thumbnail n05\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2971.jpg\" alt=\"Seed germination experiment in a petri dish\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_4914.jpg\" class=\"thumbnail n06\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_4914.jpg\" alt=\"Native seed viability project fieldwork\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2773.jpg\" class=\"thumbnail n07\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2773.jpg\" alt=\"Labeled seed dishes on refrigerator shelves\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/native-seeds/img_2891.jpg\" class=\"thumbnail n08\"><span class=\"frame\"><img src=\"assets/images/sustainability/native-seeds/img_2891.jpg\" alt=\"Close-up of a native seed under a microscope\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "sustainability-oak-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "sustainability-oak-context",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-oak-work",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-oak-links",
+          "type": "buttons",
+          "tag": "div",
+          "openInNewTab": true
+        },
+        {
+          "key": "sustainability-oak-gallery",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/sustainability/wildlife-crossing/img_8127.jpg\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/sustainability/wildlife-crossing/img_8127.jpg\" alt=\"Mushroom gills documented during woodland collection\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/wildlife-crossing/img_8125.jpg\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/sustainability/wildlife-crossing/img_8125.jpg\" alt=\"Wildlife crossing construction viewed from the surrounding hills\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/wildlife-crossing/img_4440.jpg\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/sustainability/wildlife-crossing/img_4440.jpg\" alt=\"Wildlife crossing restoration project fieldwork\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/wildlife-crossing/nursery-team.jpeg\" class=\"thumbnail n04\"><span class=\"frame\"><img src=\"assets/images/sustainability/wildlife-crossing/nursery-team.jpeg\" alt=\"Project team planting seedlings on the nursery hillside\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/sustainability/wildlife-crossing/collected-fungi.jpeg\" class=\"thumbnail n05\"><span class=\"frame\"><img src=\"assets/images/sustainability/wildlife-crossing/collected-fungi.jpeg\" alt=\"Collected fungi specimens held during fieldwork\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "sustainability-energy-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "sustainability-energy-context",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-energy-work",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "sustainability-energy-links",
+          "type": "buttons",
+          "tag": "div",
+          "openInNewTab": true
         }
       ]
     }

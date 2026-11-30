@@ -89,10 +89,11 @@
 				return `<span class="alt-aquarium-button" aria-disabled="true"><span>${escapeHTML(source.trim())}</span></span>`;
 			}
 			if (spec.type === 'buttons') {
-				return [...html.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => `<a class="alt-aquarium-button" role="button" href="${m[1]}"><span>${m[2]}</span></a>`).join('');
+				return [...html.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => `<a class="alt-aquarium-button" role="button" href="${m[1]}"${spec.openInNewTab ? ' target="_blank" rel="noopener noreferrer"' : ''}><span>${m[2]}</span></a>`).join('');
 			}
 			if (spec.type === 'list') {
 				let list = html.replace(/^<(?:ul|ol)>\s*/, '').replace(/\s*<\/(?:ul|ol)>$/, '');
+				if (spec.openInNewTab) list = list.replace(/<a\b/g, '<a target="_blank" rel="noopener noreferrer"');
 				let index = 0;
 				return list.replace(/<li>/g, () => `<li class="n${String(++index).padStart(2, '0')}">`);
 			}

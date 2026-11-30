@@ -7,6 +7,7 @@ Each file contains the current text and photos for one main subpage:
 - [FAST at UCLA](fast-at-ucla.md)
 - [Zarlab](zarlab.md)
 - [PRForm](prform.md)
+- [Sustainability](sustainability.md)
 - [Personal brand](personal-brand.md)
 - [Articles](articles.md)
 
@@ -67,3 +68,7 @@ If a marker or table is accidentally broken, the local command reports the probl
 ## Subpage template
 
 Open `index.html#template` to preview the reusable subpage layout. Edit `content/template.md` to try titles, subtitles, buttons, body paragraphs, image captions, and results text. Replace the placeholder image link with a project asset. When creating another route, copy its section shell and manifest entry too, using unique content keys.
+
+## Standalone project documents
+
+Store shareable manuscripts, presentations, and other standalone project documents as PDFs in [Nathan’s project-file Drive folder](https://drive.google.com/drive/folders/1JXpScWKVKLpks5ciSTP63rgupCdBObCd). Use their verified Drive viewer URLs in Markdown button blocks. Set `openInNewTab: true` on the corresponding block in `manifest.json`, as for the résumé. The persistent project preference is in `AGENTS.md`.
