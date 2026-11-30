@@ -33,11 +33,15 @@
 	home.querySelectorAll('.alt-expanding-fish').forEach((expandingFish) => {
 		const project = expandingFish.closest('[data-alt-project]').dataset.altProject;
 		const fixedPhotos = expandingFish.hasAttribute('data-fixed-photos');
-		const photoSources = [...new Set(
+		const readPhotoSources = () => [...new Set(
 			[...document.querySelectorAll(`#${project}-section img`)]
 				.map((image) => image.dataset.src || image.getAttribute('src'))
 				.filter((src) => src && !src.startsWith('data:'))
 		)];
+		let photoSources = readPhotoSources();
+		document.addEventListener('portfolio:content-updated', (event) => {
+			if (event.detail.route === project) photoSources = readPhotoSources();
+		});
 		const photoStrip = expandingFish.querySelector('.alt-fish-photos');
 		// Keep hit testing independent of the animated visual.
 		const trigger = document.createElement('a');

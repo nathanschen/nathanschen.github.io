@@ -1,0 +1,878 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "route": "about",
+      "file": "content/about.md",
+      "blocks": [
+        {
+          "key": "text65",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text30",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "buttons11",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "text32",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text31",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text23",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text40",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text64",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text12",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "client",
+      "file": "content/client-photography.md",
+      "blocks": [
+        {
+          "key": "text16",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text22",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "buttons05",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "text06",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text37",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "gallery11",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery11/4d81a6ed_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery11/4d81a6ed.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/1050a0dc_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery11/1050a0dc.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/e70f2976_original.jpg?v=60fdec52\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/gallery11/e70f2976.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/e96415b6_original.jpg?v=60fdec52\" class=\"thumbnail n04\"><span class=\"frame\"><img src=\"assets/images/gallery11/e96415b6.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/1b624bcc_original.jpg?v=60fdec52\" class=\"thumbnail n05\"><span class=\"frame\"><img src=\"assets/images/gallery11/1b624bcc.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/162de254_original.jpg?v=60fdec52\" class=\"thumbnail n06\"><span class=\"frame\"><img src=\"assets/images/gallery11/162de254.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery11/cc6d69b5_original.jpg?v=60fdec52\" class=\"thumbnail n07\"><span class=\"frame\"><img src=\"assets/images/gallery11/cc6d69b5.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "text18",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text02",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "gallery03",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery03/be0502ca_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery03/be0502ca.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery03/6f49552e_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery03/6f49552e.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery03/4167609c_original.jpg?v=60fdec52\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/gallery03/4167609c.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery03/e6d7ce5a_original.jpg?v=60fdec52\" class=\"thumbnail n04\"><span class=\"frame\"><img src=\"assets/images/gallery03/e6d7ce5a.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "fastatucla",
+      "file": "content/fast-at-ucla.md",
+      "blocks": [
+        {
+          "key": "text19",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text44",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links22",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links26",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "text50",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "gallery09",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery09/9e0284b8_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery09/9e0284b8.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery09/55f842fc_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery09/55f842fc.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links06",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links16",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "text42",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text33",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "gallery07",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery07/b35e58d2_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery07/b35e58d2.jpg?v=60fdec52\" alt=\"FAST at UCLA Executive Directors 2024-2025\" title=\"FAST at UCLA Executive Directors 2024-2025\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "text39",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links15",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links21",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery06",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery06/865c162a_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery06/865c162a.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery06/8d4ce282_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery06/8d4ce282.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links25",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links13",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery13",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery13/77935bd9_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery13/77935bd9.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery13/4241fb1a_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery13/4241fb1a.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links03",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links05",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery01",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery01/5dacd91e_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery01/5dacd91e.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery01/d1e0bbdd_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery01/d1e0bbdd.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links27",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links28",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery18",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery18/3d3f7e4e_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery18/3d3f7e4e.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery18/f2a9f2c3_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery18/f2a9f2c3.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links29",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links30",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery14",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery14/6c6fc0ba_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery14/6c6fc0ba.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery14/fedfc33e_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery14/fedfc33e.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "links04",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "links14",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "gallery17",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery17/86c27994_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery17/86c27994.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery17/dd27a69e_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery17/dd27a69e.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery17/81dc4be6_original.jpg?v=60fdec52\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/gallery17/81dc4be6.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery17/4a22d5be_original.jpg?v=60fdec52\" class=\"thumbnail n04\"><span class=\"frame\"><img src=\"assets/images/gallery17/4a22d5be.jpg?v=60fdec52\" alt=\"Untitled\" title=\"Untitled\" loading=\"lazy\"></span></a></li>"
+          ]
+        }
+      ]
+    },
+    {
+      "route": "zarlab",
+      "file": "content/zarlab.md",
+      "blocks": [
+        {
+          "key": "zarlab-01",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "zarlab-02",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-03",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "zarlab-04",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-05",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-06",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-07",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/checker-interface.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/checker-interface.jpg\" alt=\"Labware Setup Checker interface with annotated camera feed, status updates, detection logs, and predicted protocol\" width=\"1496\" height=\"1500\" loading=\"lazy\"></a><figcaption>The browser interface brings the camera feed, detection logs, and protocol reference into one view.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "zarlab-08",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-09",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-10",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "zarlab-11",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/application-flow.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/application-flow.jpg\" alt=\"Diagram of user, browser, and backend interactions from session creation through analysis and session release\" width=\"1800\" height=\"817\" loading=\"lazy\"></a><figcaption>Application flow: capture, analysis, protocol matching, logs, and session management. Team manuscript figure.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "zarlab-12",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-13",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-14",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-15",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/deck-before-verification.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/deck-before-verification.jpg\" alt=\"Camera image of an Opentrons Flex deck before verification\" width=\"1439\" height=\"959\" loading=\"lazy\"></a><figcaption>The camera sees the physical deck.</figcaption></figure></li>",
+            "<li><figure><a href=\"assets/images/zarlab/verified-deck.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/verified-deck.jpg\" alt=\"Annotated deck with green correct states and colored setup mismatches\" width=\"776\" height=\"517\" loading=\"lazy\"></a><figcaption>The checker returns slot-level labels and highlights mismatches.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "zarlab-16",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-17",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-18",
+          "type": "table",
+          "tag": "table",
+          "caption": "Evaluation of the Labware Setup Checker"
+        },
+        {
+          "key": "zarlab-19",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-20",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/camera-view-one.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/camera-view-one.jpg\" alt=\"Annotated Flex deck from an alternate camera position\" width=\"1075\" height=\"717\" loading=\"lazy\"></a><figcaption>Alternate camera viewpoint used to examine robustness.</figcaption></figure></li>",
+            "<li><figure><a href=\"assets/images/zarlab/camera-view-two.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/camera-view-two.jpg\" alt=\"Annotated Flex deck from another camera position\" width=\"1049\" height=\"699\" loading=\"lazy\"></a><figcaption>The same deck viewed from a different angle.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "zarlab-21",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-22",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-23",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-24",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/vision-pipeline.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/vision-pipeline.jpg\" alt=\"Diagram of camera capture, segmentation, geometric slot correction, classification, protocol matching, and interface output\" width=\"1800\" height=\"1005\" loading=\"lazy\"></a><figcaption>The team\u2019s vision and protocol-matching pipeline.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "zarlab-25",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-26",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-27",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-28",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "zarlab-29",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "zarlab-30",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "prform",
+      "file": "content/prform.md",
+      "blocks": [
+        {
+          "key": "prform-01",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "prform-02",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-03",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-04",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "prform-05",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-06",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-07",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-08",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-09",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-10",
+          "type": "list",
+          "tag": "ul"
+        },
+        {
+          "key": "prform-11",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/prform/dataset-workflow.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/dataset-workflow.jpg\" alt=\"PRForm dataset workflow linking NCBI inputs, normalized metadata, sequence clusters, annotation features, and a joined model-ready dataset\" width=\"1900\" height=\"781\" loading=\"lazy\"></a><figcaption>Data curation workflow from the manuscript draft: source records become derived tables, then a validated join produces the model-ready dataset.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "prform-12",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-13",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-14",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-15",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/prform/model-and-benchmarks.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/model-and-benchmarks.jpg\" alt=\"Draft figure showing PRForm architecture and comparisons with PRFect on independent and genus-held-out evaluation sets\" width=\"916\" height=\"920\" loading=\"lazy\"></a><figcaption>Draft Figure 1: model architecture and benchmark comparisons. These are team results from the supplied manuscript draft.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "prform-16",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-17",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-18",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-19",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-20",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-21",
+          "type": "table",
+          "tag": "table",
+          "caption": "Draft Table S1 \u00b7 positive-only independent subsets"
+        },
+        {
+          "key": "prform-22",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-23",
+          "type": "table",
+          "tag": "table",
+          "caption": "Draft Table S3 \u00b7 end-to-end runtime for 100 genomes"
+        },
+        {
+          "key": "prform-24",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-25",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-26",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-27",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-28",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/prform/prediction-analysis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/prediction-analysis.jpg\" alt=\"Draft analysis of PRForm scores, confusion matrix, false-positive categories, and an example candidate frameshift\" width=\"1684\" height=\"914\" loading=\"lazy\"></a><figcaption>Draft Figure 2: predictions and apparent false positives, including a candidate for further investigation.</figcaption></figure></li>",
+            "<li><figure><a href=\"assets/images/prform/virome-scale-predictions.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/virome-scale-predictions.jpg\" alt=\"Draft PRForm analysis across viral genomes, protein functions, and structural annotation groups\" width=\"1143\" height=\"881\" loading=\"lazy\"></a><figcaption>Draft Figure 3: virome-scale predictions and protein context. Predicted candidates are not experimentally confirmed discoveries.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "prform-29",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-30",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-31",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/prform/model-interpretation.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/prform/model-interpretation.jpg\" alt=\"Draft interpretation figure combining integrated-gradient profiles, discovered motifs, and in-silico perturbation experiments\" width=\"1680\" height=\"1031\" loading=\"lazy\"></a><figcaption>Draft Figure 5: integrated gradients, motif analysis, and in-silico experiments. Interpretation results belong to the collaborative project.</figcaption></figure></li>"
+          ]
+        },
+        {
+          "key": "prform-32",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "prform-33",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-34",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "prform-35",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "mebrand",
+      "file": "content/personal-brand.md",
+      "blocks": [
+        {
+          "key": "mebrand-01",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "mebrand-02",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "mebrand-03",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text43",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "mebrand-05",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text52",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "gallery02",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/gallery02/2257b281_original.jpg?v=60fdec52\" class=\"thumbnail n01\"><span class=\"frame\"><img src=\"assets/images/gallery02/2257b281.jpg?v=60fdec52\" alt=\"Nathan Chen standing beneath a brick arcade\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery02/889feca7_original.jpg?v=60fdec52\" class=\"thumbnail n02\"><span class=\"frame\"><img src=\"assets/images/gallery02/889feca7.jpg?v=60fdec52\" alt=\"Nathan Chen seated on dark sand\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/gallery02/a9f50161_original.jpg?v=60fdec52\" class=\"thumbnail n03\"><span class=\"frame\"><img src=\"assets/images/gallery02/a9f50161.jpg?v=60fdec52\" alt=\"Nathan Chen beside the sea\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
+          "key": "mebrand-08",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text54",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text57",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text63",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "mebrand-12",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text59",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text21",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text51",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text49",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text56",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "text48",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "mebrand-21",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "text26",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    },
+    {
+      "route": "articles",
+      "file": "content/articles.md",
+      "blocks": [
+        {
+          "key": "text11",
+          "type": "heading",
+          "tag": "h1"
+        },
+        {
+          "key": "articles-02",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links02",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-04",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links18",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-06",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links08",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-08",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links12",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-10",
+          "type": "text",
+          "tag": "p"
+        },
+        {
+          "key": "links01",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-12",
+          "type": "text",
+          "tag": "p"
+        }
+      ]
+    }
+  ]
+}
