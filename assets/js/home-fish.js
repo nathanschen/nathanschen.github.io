@@ -12,7 +12,8 @@
 		['#text45', '#text29', -1, 2.48, 1],
 		['#text62', '#text27', 1, 3.56, 1],
 		['#text60', '#text28', -1, 4.71, 1],
-		['#text61', '#text25', -1, 5.82, 1]
+		['#text61', '#text25', -1, 5.82, 1],
+		['#aquarium-sustainability-fish', '#aquarium-sustainability-label', -1, 6.94, 1]
 	];
 	const glyphSizeMultiplier = 1.25;
 	const mobileOffsets = [
@@ -21,7 +22,8 @@
 		{ x: 8, y: -6 },
 		{ x: -8, y: 10 },
 		{ x: -10, y: 4 },
-		{ x: 10, y: -8 }
+		{ x: 10, y: -8 },
+		{ x: 0, y: 6 }
 	];
 
 	if (!home || !surface) return;

@@ -180,3 +180,9 @@
 		justify-self: center;
 	}
 }
+
+#aquarium-sustainability-fish,
+#aquarium-sustainability-fish a,
+#aquarium-sustainability-fish a:hover {
+	color: #5a9e35;
+}

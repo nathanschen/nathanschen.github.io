@@ -16,7 +16,7 @@ A more sustainable California
 <!-- /content -->
 
 <!-- content: sustainability-overview -->
-Through UCLA’s Sustainable LA Grand Challenge, I collaborated with the National Park Service on two restoration projects and conducted energy research with the Smart Grid Energy Research Center. My work ranged from comparing electric truck ownership costs to collecting local fungi and designing native seed experiments. These projects connected data analysis with fieldwork, wet-lab research, and the practical needs of restoration partners.
+Through UCLA’s Sustainable LA Grand Challenge, I collaborated with the National Park Service on two projects and conducted energy research with the Smart Grid Energy Research Center. These projects entrenched me in wet-lab, field-work, and policy research, where I gained firsthand experience and a holistic picture of scientific discovery in climate resiliency and sustainability.
 <!-- /content -->
 
 <!-- content: sustainability-seeds-title -->
