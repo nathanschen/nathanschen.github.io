@@ -13,7 +13,7 @@
 		['#text62', '#text27', 1, 3.56, 1],
 		['#text60', '#text28', -1, 4.71, 1],
 		['#text61', '#text25', -1, 5.82, 1],
-		['#aquarium-sustainability-fish', '#aquarium-sustainability-label', -1, 6.94, 1]
+		['#aquarium-sustainability-fish', '#aquarium-sustainability-label', -1, Math.PI, 1]
 	];
 	const glyphSizeMultiplier = 1.25;
 	const mobileOffsets = [
@@ -139,7 +139,9 @@
 
 			item.route = {
 				scale,
-				centerX: left + (cellWidth / 2) + offset.x,
+				centerX: item.glyph.id === 'aquarium-sustainability-fish'
+					? window.innerWidth / 2
+					: left + (cellWidth / 2) + offset.x,
 				centerY: top + (cellHeight / 2) + offset.y,
 				amplitudeX: Math.max(0, (cellWidth - safeWidth - (inset * 2)) / 2),
 				amplitudeY: Math.max(0, (cellHeight - safeHeight - (inset * 2)) / 2),
