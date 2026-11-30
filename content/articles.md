@@ -8,7 +8,19 @@ home_subtitle: "My writing and other thoughts"
 <!-- /content -->
 
 <!-- content: articles-02 -->
-My writing and other thoughts
+Reported stories and personal essays
+<!-- /content -->
+
+<!-- content: articles-thoughts -->
+## Thoughts on: essays about anything
+<!-- /content -->
+
+<!-- content: articles-medium -->
+[Read on Medium](https://medium.com/@nathanschen)
+<!-- /content -->
+
+<!-- content: articles-journalism -->
+## Journalism
 <!-- /content -->
 
 <!-- content: links02 -->

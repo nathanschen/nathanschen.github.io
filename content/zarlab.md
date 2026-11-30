@@ -148,6 +148,10 @@ I integrated these exports with separate Roboflow projects for segmentation and 
 This sped up the routine work necessary to incorporate new labware, lighting conditions, and other edge cases into the training data, making our system more robust.
 <!-- /content -->
 
+<!-- content: zarlab-retraining-photo -->
+![Project team beside the Labware Setup Checker research poster](../assets/images/zarlab/research-poster-team.jpg)
+<!-- /content -->
+
 <!-- content: zarlab-28 -->
 ## Scope and future work
 <!-- /content -->

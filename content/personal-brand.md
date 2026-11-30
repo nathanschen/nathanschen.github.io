@@ -1,6 +1,6 @@
 ---
 home_title: "Personal brand"
-home_subtitle: "fish"
+home_subtitle: "Fish"
 ---
 
 <!-- content: mebrand-01 -->
@@ -8,7 +8,7 @@ home_subtitle: "fish"
 <!-- /content -->
 
 <!-- content: mebrand-02 -->
-fish
+Fish
 <!-- /content -->
 
 <!-- content: mebrand-03 -->

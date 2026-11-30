@@ -332,6 +332,18 @@ body.alt-home-active a:focus-visible {
 	margin: 0 0 0.3rem;
 }
 
+/* Research markers follow the title text. */
+.alt-project:is([data-alt-project='zarlab'], [data-alt-project='prform']) h2 a::after {
+	background: var(--alt-blue);
+	border-radius: 50%;
+	content: '';
+	display: inline-block;
+	height: 0.55em;
+	width: 0.55em;
+	margin-left: 0.5em;
+	vertical-align: 0.02em;
+}
+
 .alt-project h2 a {
 	text-decoration: none;
 }
@@ -895,6 +907,10 @@ body.logo-returning .site-main > .inner > section.inactive {
 	}
 }
 
+#articles-section .zarlab-project-title:has(a) {
+	font-size: 1.125em;
+}
+
 #articles-section .zarlab-project-title a {
 	color: inherit;
 	text-decoration: none;
@@ -906,6 +922,7 @@ body.logo-returning .site-main > .inner > section.inactive {
 }
 
 #articles-section .article-metadata {
+	font-size: 0.875em;
 	color: #666666;
 }
 

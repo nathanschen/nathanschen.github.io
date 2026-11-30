@@ -480,6 +480,15 @@
           "tag": "p"
         },
         {
+          "key": "zarlab-retraining-photo",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><figure><a href=\"assets/images/zarlab/research-poster-team.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/images/zarlab/research-poster-team.jpg\" alt=\"Project team beside the Labware Setup Checker research poster\" loading=\"lazy\"></a></figure></li>"
+          ]
+        },
+        {
           "key": "zarlab-28",
           "type": "heading",
           "tag": "h2"
@@ -821,6 +830,21 @@
           "key": "articles-02",
           "type": "text",
           "tag": "p"
+        },
+        {
+          "key": "articles-thoughts",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "articles-medium",
+          "type": "buttons",
+          "tag": "div"
+        },
+        {
+          "key": "articles-journalism",
+          "type": "heading",
+          "tag": "h2"
         },
         {
           "key": "links02",
