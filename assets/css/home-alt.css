@@ -45,6 +45,10 @@ body.alt-home-active #header {
 	vector-effect: non-scaling-stroke;
 }
 
+.alt-mobile-filter-slot {
+	display: none;
+}
+
 .alt-symbol-button {
 	position: relative;
 	display: inline-flex;
@@ -163,13 +167,39 @@ body.alt-home-active #header {
 }
 
 @media (max-width: 600px) {
-	.alt-symbol-bar {
-		--filter-rail-width: 1.4rem;
-		top: calc(0.85rem + clamp(2rem, 5vh, 3.5rem));
+	.alt-mobile-filter-slot {
+		display: block;
+		padding-bottom: 1.4rem;
 	}
 
-	.alt-symbol-button {
-		font-size: 0.65rem;
+	.alt-symbol-bar {
+		position: static;
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		width: max-content;
+		max-width: 100%;
+		padding: 0.2rem 0.35rem;
+		border: 1px solid var(--alt-blue);
+		border-radius: 999px;
+		background: #ffffff;
+	}
+
+	.alt-filter-outline {
+		display: none;
+	}
+
+	.alt-symbol-bar .alt-symbol-button {
+		width: auto;
+		min-width: 0;
+		min-height: 1.5rem;
+		padding: 0 0.35rem;
+		font-size: 14px;
+	}
+
+	.alt-symbol-bar .alt-symbol-content {
+		position: static;
+		transform: none;
 	}
 }
 

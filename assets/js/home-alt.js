@@ -7,6 +7,8 @@
 	home.classList.add('alt-homepage');
 
 	const filterBar = home.querySelector('.alt-symbol-bar');
+	const mobileFilterSlot = home.querySelector('.alt-mobile-filter-slot');
+	const mobileFilters = window.matchMedia('(max-width: 600px)');
 	const outline = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
 	outline.classList.add('alt-filter-outline');
 	outline.setAttribute('aria-hidden', 'true');
@@ -15,6 +17,16 @@
 	filterBar.prepend(outline);
 	const measureFilter = document.createElement('canvas').getContext('2d');
 	function alignFilterBar() {
+		const target = mobileFilters.matches ? mobileFilterSlot : home;
+		if (filterBar.parentElement !== target) {
+			if (mobileFilters.matches) target.append(filterBar);
+			else target.prepend(filterBar);
+			centerFilterSymbols();
+		}
+		if (mobileFilters.matches) {
+			filterBar.style.removeProperty('top');
+			return;
+		}
 		const firstProject = home.querySelector('[data-category]:not([hidden])');
 		if (firstProject?.offsetHeight) filterBar.style.top = `${firstProject.offsetTop}px`;
 	}
@@ -32,6 +44,7 @@
 	}
 	function drawFilterOutline() {
 		alignFilterBar();
+		if (mobileFilters.matches) return;
 		const bar = filterBar.getBoundingClientRect();
 		if (!bar.height) return;
 		const rows = [...filterBar.querySelectorAll('button')].map((button) => button.getBoundingClientRect());
@@ -60,6 +73,7 @@
 		});
 		outlinePath.setAttribute('d', segments.join(' ') + ' Z');
 	}
+	alignFilterBar();
 	centerFilterSymbols();
 	const filterSizeObserver = new ResizeObserver(drawFilterOutline);
 	filterSizeObserver.observe(filterBar);
@@ -67,6 +81,7 @@
 	filterBar.querySelectorAll('button').forEach((button) => filterSizeObserver.observe(button));
 	document.fonts.ready.then(() => { centerFilterSymbols(); drawFilterOutline(); });
 	window.addEventListener('resize', centerFilterSymbols);
+	mobileFilters.addEventListener('change', () => { alignFilterBar(); drawFilterOutline(); });
 
 	const cards = [...home.querySelectorAll('[data-alt-project]')];
 	const links = [...home.querySelectorAll('[data-alt-nav]')];
