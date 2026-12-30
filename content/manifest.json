@@ -810,6 +810,22 @@
           "tag": "p"
         },
         {
+          "key": "mebrand-business-cards-title",
+          "type": "heading",
+          "tag": "h2"
+        },
+        {
+          "key": "mebrand-business-cards-gallery",
+          "type": "gallery",
+          "tag": "div",
+          "shell": "<div class=\"inner\"><ul>__CONTENT_ITEMS__</ul></div>",
+          "items": [
+            "<li><a href=\"assets/images/personal-brand/business-card-2026-handheld.png\" class=\"thumbnail\"><span class=\"frame\"><img src=\"assets/images/personal-brand/business-card-2026-handheld.png\" alt=\"2026 business card held in hand, showing the blue patterned contact side\" width=\"1254\" height=\"1254\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/personal-brand/business-card-2026-front-and-back.png\" class=\"thumbnail\"><span class=\"frame\"><img src=\"assets/images/personal-brand/business-card-2026-front-and-back.png\" alt=\"2026 business card front and back, with a white fish logo on blue and patterned contact details\" width=\"1122\" height=\"1402\" loading=\"lazy\"></span></a></li>",
+            "<li><a href=\"assets/images/personal-brand/business-card-2026-arrangement.png\" class=\"thumbnail\"><span class=\"frame\"><img src=\"assets/images/personal-brand/business-card-2026-arrangement.png\" alt=\"Overlapping 2026 business cards with blue fish logos and patterned contact sides\" width=\"1086\" height=\"1448\" loading=\"lazy\"></span></a></li>"
+          ]
+        },
+        {
           "key": "mebrand-21",
           "type": "heading",
           "tag": "h2"

@@ -91,6 +91,18 @@ Nathan Chen
 Nathan Chen
 <!-- /content -->
 
+<!-- content: mebrand-business-cards-title -->
+## 2026 business cards
+<!-- /content -->
+
+<!-- content: mebrand-business-cards-gallery -->
+![2026 business card held in hand, showing the blue patterned contact side](../assets/images/personal-brand/business-card-2026-handheld.png)
+
+![2026 business card front and back, with a white fish logo on blue and patterned contact details](../assets/images/personal-brand/business-card-2026-front-and-back.png)
+
+![Overlapping 2026 business cards with blue fish logos and patterned contact sides](../assets/images/personal-brand/business-card-2026-arrangement.png)
+<!-- /content -->
+
 <!-- content: mebrand-21 -->
 ## Variations
 <!-- /content -->
