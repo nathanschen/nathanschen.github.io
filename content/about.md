@@ -1,6 +1,6 @@
 ---
 home_title: "Nathan S. Chen"
-home_subtitle: ""
+home_subtitle: "Hi, I'm Nathan. I am a data scientist in New York City."
 ---
 
 <!-- content: text65 -->

@@ -6,6 +6,68 @@
 	// The section router replaces className when a subpage is loaded directly.
 	home.classList.add('alt-homepage');
 
+	const filterBar = home.querySelector('.alt-symbol-bar');
+	const outline = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+	outline.classList.add('alt-filter-outline');
+	outline.setAttribute('aria-hidden', 'true');
+	const outlinePath = document.createElementNS(outline.namespaceURI, 'path');
+	outline.append(outlinePath);
+	filterBar.prepend(outline);
+	const measureFilter = document.createElement('canvas').getContext('2d');
+	function alignFilterBar() {
+		const firstProject = home.querySelector('[data-category]:not([hidden])');
+		if (firstProject?.offsetHeight) filterBar.style.top = `${firstProject.offsetTop}px`;
+	}
+	function centerFilterSymbols() {
+		filterBar.querySelectorAll('button').forEach((button) => {
+			const style = getComputedStyle(button);
+			measureFilter.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+			const content = button.querySelector('.alt-symbol-content');
+			const width = [content.firstElementChild, button.querySelector('.alt-symbol-initial'), content.lastElementChild]
+				.reduce((total, span) => total + measureFilter.measureText(span.textContent).width, 0);
+			button.style.setProperty('--filter-closed-width', `${width}px`);
+			const fullWidth = [...content.children].reduce((total, span) => total + measureFilter.measureText(span.textContent).width, 0);
+			button.style.setProperty('--filter-label-width', `${fullWidth}px`);
+		});
+	}
+	function drawFilterOutline() {
+		alignFilterBar();
+		const bar = filterBar.getBoundingClientRect();
+		if (!bar.height) return;
+		const rows = [...filterBar.querySelectorAll('button')].map((button) => button.getBoundingClientRect());
+		const points = [[0, 0], [rows[0].width, 0]];
+		rows.forEach((row, index) => {
+			const bottom = row.bottom - bar.top;
+			points.push([row.width, bottom]);
+			if (rows[index + 1]) points.push([rows[index + 1].width, bottom]);
+		});
+		points.push([0, bar.height]);
+		const unique = points.filter((point, index) => !index || point.some((value, axis) => value !== points[index - 1][axis]));
+		const corners = unique.filter((point, index) => {
+			const previous = unique[(index + unique.length - 1) % unique.length];
+			const next = unique[(index + 1) % unique.length];
+			return (point[0] - previous[0]) * (next[1] - point[1]) !== (point[1] - previous[1]) * (next[0] - point[0]);
+		});
+		const segments = corners.map((point, index) => {
+			const previous = corners[(index + corners.length - 1) % corners.length];
+			const next = corners[(index + 1) % corners.length];
+			const incoming = Math.hypot(previous[0] - point[0], previous[1] - point[1]);
+			const outgoing = Math.hypot(next[0] - point[0], next[1] - point[1]);
+			const radius = Math.min(8, incoming / 2, outgoing / 2);
+			const approach = [0, 1].map((axis) => point[axis] + (previous[axis] - point[axis]) * radius / incoming);
+			const departure = [0, 1].map((axis) => point[axis] + (next[axis] - point[axis]) * radius / outgoing);
+			return `${index ? 'L' : 'M'}${approach.join(',')} Q${point.join(',')} ${departure.join(',')}`;
+		});
+		outlinePath.setAttribute('d', segments.join(' ') + ' Z');
+	}
+	centerFilterSymbols();
+	const filterSizeObserver = new ResizeObserver(drawFilterOutline);
+	filterSizeObserver.observe(filterBar);
+	filterSizeObserver.observe(home.querySelector('.alt-project-stream'));
+	filterBar.querySelectorAll('button').forEach((button) => filterSizeObserver.observe(button));
+	document.fonts.ready.then(() => { centerFilterSymbols(); drawFilterOutline(); });
+	window.addEventListener('resize', centerFilterSymbols);
+
 	const cards = [...home.querySelectorAll('[data-alt-project]')];
 	const links = [...home.querySelectorAll('[data-alt-nav]')];
 	const logoFish = home.querySelector('.alt-home-logo');
@@ -30,6 +92,84 @@
 
 
 	let closeActiveFish = null;
+	const filterButtons = [...home.querySelectorAll('[data-project-filter]')];
+	const projectCards = cards.filter((card) => card.hasAttribute('data-category'));
+	const moreControls = home.querySelector('.alt-more-controls');
+	const moreButton = moreControls.querySelector('button');
+	const projectLimit = 4;
+	let selectedCategory = null;
+	let projectsExpanded = false;
+	let filterRevision = 0;
+	let filterAnimations = [];
+	async function filterProjects(category, animate = true, expanded = false) {
+		if (category === selectedCategory && expanded === projectsExpanded) return;
+		selectedCategory = category;
+		projectsExpanded = expanded;
+		const revision = ++filterRevision;
+		if (closeActiveFish) closeActiveFish();
+		const oldHome = home.getBoundingClientRect();
+		const localPosition = (element) => ({ top: element.getBoundingClientRect().top - oldHome.top });
+		const before = new Map(projectCards.filter((card) => !card.hidden)
+			.map((card) => [card, localPosition(card)]));
+		const lowerControls = [moreControls, home.querySelector('.alt-side-links')];
+		const controlsBefore = new Map(lowerControls.filter((element) => !element.hidden)
+			.map((element) => [element, localPosition(element)]));
+		filterAnimations.forEach((animation) => animation.cancel());
+		filterAnimations = [];
+		const matches = projectCards.filter((card) => category === 'all' || card.dataset.category.split(/\s+/).includes(category));
+		const visible = new Set(expanded ? matches : matches.slice(0, projectLimit));
+		const shouldShow = (card) => visible.has(card);
+		moreButton.setAttribute('aria-expanded', String(expanded));
+		moreButton.querySelector('span').textContent = expanded ? 'Less…' : 'More…';
+		const useMotion = animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		filterButtons.forEach((button) => {
+			button.setAttribute('aria-pressed', String(button.dataset.projectFilter === category));
+		});
+		if (useMotion) {
+			const leaving = [...before.keys()].filter((card) => !shouldShow(card));
+			filterAnimations = leaving.map((card) => card.animate([
+				{ opacity: 1, transform: 'translateY(0)' },
+				{ opacity: 0, transform: 'translateY(-6px)' }
+			], { duration: 120, easing: 'ease-out', fill: 'forwards' }));
+			await Promise.allSettled(filterAnimations.map((animation) => animation.finished));
+			if (revision !== filterRevision) return;
+		}
+		projectCards.forEach((card) => { card.hidden = !shouldShow(card); });
+		moreControls.hidden = matches.length <= projectLimit;
+		alignFilterBar();
+		filterAnimations.forEach((animation) => animation.cancel());
+		filterAnimations = [];
+		if (!useMotion) return;
+		const newHeight = home.getBoundingClientRect().height;
+		const easing = 'cubic-bezier(0.22, 1, 0.36, 1)';
+		filterAnimations.push(home.animate([
+			{ height: `${oldHome.height}px`, clipPath: 'inset(0 -100vw 0 -100vw)' },
+			{ height: `${newHeight}px`, clipPath: 'inset(0 -100vw 0 -100vw)' }
+		], { duration: 420, easing }));
+		function animatePosition(element, previous, delay = 0) {
+			const targetTop = element.getBoundingClientRect().top - home.getBoundingClientRect().top;
+			const offset = previous ? previous.top - targetTop : 10;
+			filterAnimations.push(element.animate([
+				{ opacity: previous ? 1 : 0, transform: `translateY(${offset}px)` },
+				{ opacity: 1, transform: 'translateY(0)' }
+			], {
+				duration: 420,
+				delay,
+				easing,
+				fill: 'backwards'
+			}));
+		}
+		projectCards.filter(shouldShow).forEach((card, index) => {
+			animatePosition(card, before.get(card), before.has(card) ? 0 : index * 16);
+		});
+		lowerControls.filter((element) => !element.hidden).forEach((element) => animatePosition(element, controlsBefore.get(element)));
+	}
+	filterButtons.forEach((button) => {
+		button.addEventListener('click', () => filterProjects(button.dataset.projectFilter));
+	});
+	moreButton.addEventListener('click', () => filterProjects(selectedCategory, true, !projectsExpanded));
+	filterProjects('all', false);
+
 	home.querySelectorAll('.alt-expanding-fish').forEach((expandingFish) => {
 		const project = expandingFish.closest('[data-alt-project]').dataset.altProject;
 		const fixedPhotos = expandingFish.hasAttribute('data-fixed-photos');
